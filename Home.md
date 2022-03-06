@@ -3,7 +3,7 @@ Welcome to the sc2022-10-u2-e1-IsabelaHernandez wiki!
 ## Sustentación parcial unidad 2
 
 (Esta vez si está en el repositorio correcto :p)
-¡Hola! A continuación mi sustentación/historia paso a paso del parcial de la Unidad 2, que después de muchos errores de compilación, y un montón de commits se logró. 
+¡Hola! A continuación mi sustentación/explicación paso a paso del parcial de la Unidad 2, que después de muchos errores de compilación, y un montón de commits se logró. 
 Empecemos:
 
 ### Punto #1
@@ -36,7 +36,8 @@ Si en el condicional encontramos que esta respuesta es sí, pasamos a un nuevo c
 
 (En el código la variable _bool_ funciona como 0 = Sí, 1 = No)
 
-4. Si la respuesta final es sí, entonces 
+4. Si la respuesta final es sí, entonces este elemento se almacena en el arreglo de salida y se incrementa la posición, la cuál al terminar de recorrer cada ciclo del código, nos permitirá definir el tamaño del arreglo de salida. 
+
 
 
 
