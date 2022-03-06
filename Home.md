@@ -25,7 +25,7 @@ Para la función _arrayCommon_ requerimos encontrar los elementos en común entr
 
 2. Si necesitamos encontrar los elementos en común, debemos **comparar**  los arreglos, esto lo logramos a través de ciclos for, dónde cada que se recorra el ciclo se compara cada elemento del primer arreglo con los elementos del segundo, _uno a uno_ (lo imagino como cuando se explica la propiedad distributiva de la multiplicación)
 
-3. Tenemos entonces que responder la pregunta ¿Encontramos elementos a  almacenar? Dichos elementos tendrían que pasar por dos filtros para ser almacenados:
+3. Tenemos entonces que responder la pregunta ¿Encontramos elementos a almacenar? Dichos elementos tendrían que pasar por dos filtros para ser almacenados:
 (Para esto realizamos un condicional, y utilizamos una variable que funcionaría como respuesta de sí/no)
 
 * **Es un elemento común entre los dos arreglos:**
